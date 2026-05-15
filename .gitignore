@@ -4,3 +4,6 @@ __pycache__/
 target/
 dbt_packages/
 .streamlit/secrets.toml
+.dlt/
+.venv/
+logs/
